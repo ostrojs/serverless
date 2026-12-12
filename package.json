@@ -1,6 +1,6 @@
 {
     "name": "@ostro/serverless",
-    "version": "2.0.0-alpha.4",
+    "version": "2.0.0",
     "description": "Serverless module for OstroJS",
     "main": "serverless.js",
     "scripts": {
@@ -43,7 +43,7 @@
         }
     },
     "devDependencies": {
-        "@ostro/builder": "^2.0.0-alpha.5",
+        "@ostro/builder": "^2.0.0",
         "@types/jest": "^30.0.0",
         "@types/node": "^22.0.0",
         "jest": "^30.5.2",
